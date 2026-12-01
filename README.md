@@ -3,7 +3,7 @@
 
 ------------------------------------------------------------------------
 
-## 📌 1. Project Overview
+## 📌  Project Overview
 
 The **ATM Simulator with Real-Time Transaction Logging** is an embedded
 systems project developed using the **LPC2148 ARM7 microcontroller** and
@@ -21,7 +21,7 @@ computer's serial terminal.
 An external interrupt is used to access the RTC date and time editing
 functionality.
 
-## 🎯 2. Project Objectives
+## 🎯  Project Objectives
 
 -   Develop an ATM simulation system using the LPC2148 microcontroller.
 -   Implement PIN-based user authentication.
@@ -32,7 +32,7 @@ functionality.
 -   Transmit transaction details through UART.
 -   Implement external interrupt functionality.
 
-## ✨ 3. Project Features
+## ✨  Project Features
 
 -   PIN-based login authentication.
 -   Three-attempt login restriction.
@@ -47,7 +47,7 @@ functionality.
 -   LCD-based user interface.
 -   Buzzer indication for alerts.
 
-## 🔧 4. Hardware Requirements
+## 🔧  Hardware Requirements
 
   Component                      Purpose
   ------------------------------ ----------------------------
@@ -59,14 +59,14 @@ functionality.
   Push Button                    External interrupt input
   USB-to-UART Interface          Serial communication
 
-## 💻 5. Software Requirements
+## 💻  Software Requirements
 
 -   Keil µVision IDE
 -   Embedded C Programming
 -   Flash Magic
 -   UART Serial Terminal
 
-## 🏗️ 6. System Architecture
+## 🏗️  System Architecture
 
 The LPC2148 microcontroller acts as the main controller of the ATM
 system.
@@ -94,9 +94,9 @@ filename shown below (or update the path to match your actual filename).
 6.  Transaction details are transmitted through UART0.
 7.  The LCD displays the transaction result.
 
-## 🔌 7. Hardware Interfacing
+## 🔌  Hardware Interfacing
 
-### 🖥️ 7.1 LCD Interfacing
+### 🖥️  LCD Interfacing
 
 A 16×2 LCD is used to display ATM messages, PIN entry prompts, account
 balance, and transaction status.
@@ -108,7 +108,7 @@ balance, and transaction status.
   RW        P0.17
   EN        P0.18
 
-### 🔢 7.2 Keypad Interfacing
+### 🔢  Keypad Interfacing
 
 A 4×4 matrix keypad is used to enter the ATM PIN, select menu options,
 and enter transaction amounts.
@@ -132,7 +132,7 @@ and enter transaction amounts.
 3.  The pressed key value is returned to the ATM program.
 4.  The entered value is processed according to the selected operation.
 
-### 🕒 7.3 Real-Time Clock (RTC) Interfacing
+### 🕒  Real-Time Clock (RTC) Interfacing
 
 The internal RTC of the LPC2148 is used to maintain the current date and
 time.
@@ -145,7 +145,7 @@ time.
 4.  Date and time are included in the transaction log.
 5.  An external interrupt provides access to the RTC editing menu.
 
-### 📡 7.4 UART0 Interfacing
+### 📡  UART0 Interfacing
 
 UART0 (Universal Asynchronous Receiver/Transmitter) is used for serial
 communication between the LPC2148 and the computer.
@@ -169,7 +169,7 @@ communication between the LPC2148 and the computer.
 Transaction details are transmitted through UART0 and displayed on the
 computer's serial terminal.
 
-### 🔔 7.5 Buzzer Interfacing
+### 🔔  Buzzer Interfacing
 
 A buzzer is connected to the LPC2148 to provide audio alerts during ATM
 operations.
@@ -181,7 +181,7 @@ operations.
 The buzzer is controlled through the LPC2148 GPIO pin and provides an
 alert during the ATM lock condition.
 
-### ⚡ 7.6 External Interrupt Interfacing
+### ⚡  External Interrupt Interfacing
 
 External Interrupt 1 (EINT1) is used to access the RTC date and time
 editing functionality.
@@ -193,9 +193,9 @@ editing functionality.
 When the interrupt button is pressed, the microcontroller detects the
 interrupt and executes the corresponding interrupt service routine.
 
-## 🏧 8. ATM Operations
+## 🏧 ATM Operations
 
-### 🔐 8.1 User Authentication
+### 🔐  User Authentication
 
 -   The user enters the PIN using the keypad.
 -   The system verifies the entered PIN.
@@ -203,13 +203,13 @@ interrupt and executes the corresponding interrupt service routine.
 -   If the PIN is incorrect, another attempt is provided.
 -   After three incorrect attempts, the ATM enters the lock condition.
 
-### 💰 8.2 Balance Enquiry
+### 💰  Balance Enquiry
 
 -   The user selects the balance enquiry option.
 -   The current account balance is retrieved.
 -   The balance is displayed on the LCD.
 
-### 💸 8.3 Cash Withdrawal
+### 💸  Cash Withdrawal
 
 -   The user selects the withdrawal option.
 -   The withdrawal amount is entered using the keypad.
@@ -218,14 +218,14 @@ interrupt and executes the corresponding interrupt service routine.
 -   If all conditions are satisfied, the amount is deducted from the
     account balance.
 
-### 💵 8.4 Cash Deposit
+### 💵  Cash Deposit
 
 -   The user selects the deposit option.
 -   The deposit amount is entered using the keypad.
 -   The system checks whether the amount is a multiple of 100.
 -   If valid, the amount is added to the account balance.
 
-### 📜 8.5 Transaction History
+### 📜  Transaction History
 
 The system maintains transaction details for later reference.
 
@@ -239,12 +239,12 @@ Transaction history includes:
 
 The project maintains a maximum history of 10 transactions.
 
-### 🔑 8.6 PIN Change
+### 🔑  PIN Change
 
 The user can change the existing ATM PIN through the PIN change option.
 The system verifies the required PIN inputs before updating the PIN.
 
-### 📊 8.7 Transaction Logging
+### 📊 Transaction Logging
 
 Whenever a transaction is performed:
 
@@ -279,7 +279,7 @@ if necessary.
 
 ![ATM Program Flowchart](images/atm_flowchart.png)
 
-## 🧩 10. Software Architecture
+## 🧩  Software Architecture
 
 The project is developed using Embedded C and divided into multiple
 modules. Each module performs a specific function, making the program
@@ -316,7 +316,7 @@ easier to understand, maintain, and debug.
   interrupt.c   External interrupt handling
   delay.c       Delay generation
 
-## 📂 11. Project Folder Structure
+## 📂  Project Folder Structure
 
 The source code is organized into separate source and header files based
 on functionality.
@@ -353,13 +353,8 @@ ATM-Simulator-LPC2148/
 ├── images/
 │   ├── system_block_diagram.png
 │   └── atm_flowchart.png
-│
-└── videos/
-    ├── atm_demo.mp4
-    └── transaction_logging.mp4
-```
 
-## 🧪 12. Testing and Results
+## 🧪  Testing and Results
 
 The ATM Simulator was tested to verify the functionality of different
 operations and hardware components.
@@ -404,7 +399,7 @@ operations and hardware components.
 -   UART0 transmits transaction details to the serial terminal.
 -   Buzzer provides an audio alert during the lock condition.
 
-## ⚠️ 13. Project Limitations
+## ⚠️  Project Limitations
 
 1.  The project uses a predefined account number and PIN.
 2.  The account balance is maintained in program memory and is not
@@ -421,7 +416,7 @@ operations and hardware components.
 8.  The project does not include advanced banking security features such
     as encryption or biometric authentication.
 
-## 🚀 14. Future Enhancements
+## 🚀  Future Enhancements
 
 1.  **Multiple User Accounts:** Support multiple users with separate
     account details and PINs.
@@ -439,7 +434,7 @@ operations and hardware components.
 8.  **Additional ATM Operations:** Implement fund transfer and
     mini-statement features.
 
-## 📚 15. Learning Outcomes
+## 📚  Learning Outcomes
 
 Through this project, the following technical skills and concepts were
 learned:
@@ -455,7 +450,7 @@ learned:
 9.  Dividing embedded software into multiple modules.
 10. Implementing ATM operations and real-time transaction logging.
 
-## 🎓 16. Conclusion
+## 🎓 Conclusion
 
 The **ATM Simulator with Real-Time Transaction Logging using LPC2148**
 is an embedded systems project developed using Embedded C.
@@ -473,22 +468,5 @@ real-time transaction logging on a serial terminal.
 This project provides practical experience in microcontroller
 programming, hardware interfacing, peripheral configuration, interrupt
 handling, UART communication, and embedded system development.
-
-------------------------------------------------------------------------
-
-```{=html}
-<p align="center">
-```
-`<b>`{=html}Technologies Used`</b>`{=html}`<br>`{=html} Embedded C \|
-ARM7 \| LPC2148 \| Keil µVision \| UART0 \| RTC \| LCD \| 4×4 Keypad \|
-External Interrupts
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<b>`{=html}Project Domain:`</b>`{=html} Embedded Systems
-```{=html}
 </p>
 ```
