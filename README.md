@@ -81,7 +81,7 @@ computer's serial terminal.
 Add your system block diagram image to the `images` folder and use the
 filename shown below (or update the path to match your actual filename).
 
-![ATM System Block Diagram](images/system_block_diagram.png)
+![ATM System Block Diagram](atm_block_diagram.png)
 
 ### ⚙️ Working Principle
 
