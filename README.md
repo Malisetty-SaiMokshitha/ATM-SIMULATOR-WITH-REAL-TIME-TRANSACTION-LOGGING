@@ -1,21 +1,5 @@
 # 💳 ATM Simulator with Real-Time Transaction Logging using LPC2148
 
-```{=html}
-<p align="center">
-```
-`<b>`{=html}ARM7 \| Embedded C \| LPC2148 \| UART0 \| RTC`</b>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-An Embedded C-based ATM simulation system featuring PIN authentication,
-transaction management, RTC-based timestamps, and UART transaction
-logging.
-```{=html}
-</p>
-```
 
 ------------------------------------------------------------------------
 
