@@ -303,7 +303,7 @@ easier to understand, maintain, and debug.
                       delay.c
 ```
 
-### Description of Software Modules
+## Description of Software Modules
 
   Module        Responsibility
   ------------- -------------------------------------------
@@ -316,12 +316,11 @@ easier to understand, maintain, and debug.
   interrupt.c   External interrupt handling
   delay.c       Delay generation
 
-## 📂  Project Folder Structure
+## 📂 Project Folder Structure
 
-The source code is organized into separate source and header files based
-on functionality.
+The source code is organized into separate source and header files based on functionality.
 
-``` text
+```text
 ATM-Simulator-LPC2148/
 │
 ├── README.md
@@ -350,123 +349,86 @@ ATM-Simulator-LPC2148/
 │   ├── defines.h
 │   └── types.h
 │
-├── images/
-│   ├── system_block_diagram.png
-│   └── atm_flowchart.png
+└── images/
+    ├── system_block_diagram.png
+    └── atm_flowchart.png
+```
 
-## 🧪  Testing and Results
+## 🧪 Testing and Results
 
-The ATM Simulator was tested to verify the functionality of different
-operations and hardware components.
+The ATM Simulator was tested to verify the functionality of different operations and hardware components.
 
 ### Test Cases
 
-  -----------------------------------------------------------------------
-  Test Case                           Expected Result
-  ----------------------------------- -----------------------------------
-  Correct PIN                         ATM menu should be displayed
-
-  Incorrect PIN                       Error message should be displayed
-
-  Three incorrect attempts            ATM lock alert should be activated
-
-  Balance Enquiry                     Current balance should be displayed
-
-  Cash Withdrawal                     Account balance should be updated
-
-  Cash Deposit                        Account balance should be updated
-
-  Transaction History                 Stored transactions should be
-                                      displayed
-
-  UART Communication                  Transaction details should appear
-                                      on the serial terminal
-
-  RTC Functionality                   Date and time should be available
-                                      for transaction logging
-
-  External Interrupt                  Interrupt routine should execute
-                                      when the button is pressed
-  -----------------------------------------------------------------------
+| Test Case                | Expected Result                                         |
+|--------------------------|---------------------------------------------------------|
+| Correct PIN              | ATM menu should be displayed                            |
+| Incorrect PIN            | Error message should be displayed                       |
+| Three incorrect attempts | ATM lock alert should be activated                      |
+| Balance Enquiry          | Current balance should be displayed                     |
+| Cash Withdrawal          | Account balance should be updated                       |
+| Cash Deposit             | Account balance should be updated                       |
+| Transaction History      | Stored transactions should be displayed                 |
+| UART Communication       | Transaction details should appear on the serial terminal |
+| RTC Functionality        | Date and time should be available for transaction logging |
+| External Interrupt       | Interrupt routine should execute when the button is pressed |
 
 ### Observed Results
 
--   LCD displays ATM messages and transaction details.
--   Keypad accepts user input.
--   PIN verification controls access to ATM operations.
--   Deposit and withdrawal operations update the account balance.
--   RTC provides timestamp information.
--   UART0 transmits transaction details to the serial terminal.
--   Buzzer provides an audio alert during the lock condition.
+- LCD displays ATM messages and transaction details.
+- Keypad accepts user input.
+- PIN verification controls access to ATM operations.
+- Deposit and withdrawal operations update the account balance.
+- RTC provides timestamp information.
+- UART0 transmits transaction details to the serial terminal.
+- Buzzer provides an audio alert during the lock condition.
 
-## ⚠️  Project Limitations
+## ⚠️ Project Limitations
 
-1.  The project uses a predefined account number and PIN.
-2.  The account balance is maintained in program memory and is not
-    connected to a real banking database.
-3.  Transaction history can store a maximum of 10 transactions.
-4.  The system does not support real bank transactions or online payment
-    services.
-5.  External interrupt functionality depends on the connected hardware
-    button.
-6.  UART transaction logging requires a serial terminal and a proper
-    communication connection.
-7.  The ATM lock mechanism is a demonstration feature and does not
-    provide a real 24-hour security lock.
-8.  The project does not include advanced banking security features such
-    as encryption or biometric authentication.
+1. The project uses a predefined account number and PIN.
+2. The account balance is maintained in program memory and is not connected to a real banking database.
+3. Transaction history can store a maximum of 10 transactions.
+4. The system does not support real bank transactions or online payment services.
+5. External interrupt functionality depends on the connected hardware button.
+6. UART transaction logging requires a serial terminal and a proper communication connection.
+7. The ATM lock mechanism is a demonstration feature and does not provide a real 24-hour security lock.
+8. The project does not include advanced banking security features such as encryption or biometric authentication.
 
-## 🚀  Future Enhancements
+## 🚀 Future Enhancements
 
-1.  **Multiple User Accounts:** Support multiple users with separate
-    account details and PINs.
-2.  **EEPROM Storage:** Store account details and transaction history in
-    non-volatile memory.
-3.  **Improved Security:** Add PIN encryption and stronger
-    authentication methods.
-4.  **Biometric Authentication:** Integrate fingerprint authentication
-    for secure access.
-5.  **GSM Communication:** Send transaction notifications through SMS.
-6.  **Advanced Display:** Use a graphical LCD or OLED display for a
-    better user interface.
-7.  **Database Integration:** Store transaction records in an external
-    database.
-8.  **Additional ATM Operations:** Implement fund transfer and
-    mini-statement features.
+1. **Multiple User Accounts:** Support multiple users with separate account details and PINs.
+2. **EEPROM Storage:** Store account details and transaction history in non-volatile memory.
+3. **Improved Security:** Add PIN encryption and stronger authentication methods.
+4. **Biometric Authentication:** Integrate fingerprint authentication for secure access.
+5. **GSM Communication:** Send transaction notifications through SMS.
+6. **Advanced Display:** Use a graphical LCD or OLED display for a better user interface.
+7. **Database Integration:** Store transaction records in an external database.
+8. **Additional ATM Operations:** Implement fund transfer and mini-statement features.
 
-## 📚  Learning Outcomes
+## 📚 Learning Outcomes
 
-Through this project, the following technical skills and concepts were
-learned:
+Through this project, the following technical skills and concepts were learned:
 
-1.  Understanding the LPC2148 ARM7 microcontroller architecture.
-2.  Developing embedded applications using Embedded C.
-3.  Interfacing a 16×2 LCD with a microcontroller.
-4.  Understanding 4×4 matrix keypad scanning.
-5.  Working with the internal Real-Time Clock (RTC).
-6.  Configuring UART0 for serial communication.
-7.  Implementing external interrupts and interrupt service routines.
-8.  Understanding GPIO pin configuration and control.
-9.  Dividing embedded software into multiple modules.
+1. Understanding the LPC2148 ARM7 microcontroller architecture.
+2. Developing embedded applications using Embedded C.
+3. Interfacing a 16×2 LCD with a microcontroller.
+4. Understanding 4×4 matrix keypad scanning.
+5. Working with the internal Real-Time Clock (RTC).
+6. Configuring UART0 for serial communication.
+7. Implementing external interrupts and interrupt service routines.
+8. Understanding GPIO pin configuration and control.
+9. Dividing embedded software into multiple modules.
 10. Implementing ATM operations and real-time transaction logging.
 
 ## 🎓 Conclusion
 
-The **ATM Simulator with Real-Time Transaction Logging using LPC2148**
-is an embedded systems project developed using Embedded C.
+The **ATM Simulator with Real-Time Transaction Logging using LPC2148** is an embedded systems project developed using Embedded C.
 
-The project demonstrates basic ATM operations such as PIN verification,
-balance enquiry, cash withdrawal, cash deposit, PIN change, and
-transaction history.
+The project demonstrates basic ATM operations such as PIN verification, balance enquiry, cash withdrawal, cash deposit, PIN change, and transaction history.
 
-The LPC2148 microcontroller controls the connected peripherals,
-including the LCD, keypad, RTC, buzzer, and UART0.
+The LPC2148 microcontroller controls the connected peripherals, including the LCD, keypad, RTC, buzzer, and UART0.
 
-The RTC provides date and time information, while UART0 enables
-real-time transaction logging on a serial terminal.
+The RTC provides date and time information, while UART0 enables real-time transaction logging on a serial terminal.
 
-This project provides practical experience in microcontroller
-programming, hardware interfacing, peripheral configuration, interrupt
-handling, UART communication, and embedded system development.
-</p>
-```
+This project provides practical experience in microcontroller programming, hardware interfacing, peripheral configuration, interrupt handling, UART communication, and embedded system development.
+
