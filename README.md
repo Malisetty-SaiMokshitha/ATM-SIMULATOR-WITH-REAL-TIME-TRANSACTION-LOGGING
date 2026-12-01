@@ -49,15 +49,15 @@ functionality.
 
 ## 🔧  Hardware Requirements
 
-  Component                      Purpose
-  ------------------------------ ----------------------------
-  LPC2148 ARM7 Microcontroller   Main controller
-  16×2 LCD Display               Displaying ATM information
-  4×4 Matrix Keypad              User input
-  Internal RTC                   Date and time management
-  Buzzer                         Audio indication
-  Push Button                    External interrupt input
-  USB-to-UART Interface          Serial communication
+| S.No | Component                    | Purpose                    |
+|:----:|------------------------------|----------------------------|
+| 1    | LPC2148 ARM7 Microcontroller | Main controller            |
+| 2    | 16×2 LCD Display             | Displaying ATM information |
+| 3    | 4×4 Matrix Keypad            | User input                 |
+| 4    | Internal RTC                 | Date and time management   |
+| 5    | Buzzer                       | Audio indication           |
+| 6    | Push Button                  | External interrupt input   |
+| 7    | USB-to-UART Interface        | Serial communication       |
 
 ## 💻  Software Requirements
 
