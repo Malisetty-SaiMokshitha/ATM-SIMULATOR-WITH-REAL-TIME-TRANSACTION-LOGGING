@@ -277,7 +277,7 @@ The overall working sequence of the ATM system is:
 Add your flowchart image to the `images` folder and update the filename
 if necessary.
 
-![ATM Program Flowchart](images/atm_flowchart.png)
+![ATM Program Flowchart](atm_flowchart.png)
 
 ## 🧩  Software Architecture
 
