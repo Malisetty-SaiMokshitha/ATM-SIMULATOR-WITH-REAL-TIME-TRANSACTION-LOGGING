@@ -292,7 +292,7 @@ easier to understand, maintain, and debug.
                             |
           +-----------------+-----------------+
           |                 |                 |
-        atm.c             rtc.c          interrupt.c
+        atm.c             rtc1.c          interrupt.c
           |                 |                 |
     ATM operations     Date and time     EINT handling
           |
@@ -311,7 +311,7 @@ easier to understand, maintain, and debug.
   atm.c         ATM operations and transaction management
   lcd.c         LCD display control
   kpm.c         Keypad input handling
-  rtc.c         Date and time management
+  rtc1.c         Date and time management
   uart.c        Serial communication
   interrupt.c   External interrupt handling
   delay.c       Delay generation
@@ -329,7 +329,7 @@ ATM-Simulator-LPC2148/
 │   ├── main.c
 │   ├── atm.c
 │   ├── interrupt.c
-│   ├── rtc.c
+│   ├── rtc1.c
 │   ├── uart.c
 │   ├── kpm.c
 │   ├── lcd.c
